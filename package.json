@@ -1,0 +1,15 @@
+
+{
+  "name": "tomatobot",
+  "version": "1.0.0",
+  "description": "A Discord bot that throws tomatoes at profile pictures",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "canvas": "^3.1.0",
+    "dotenv": "^16.4.7"
+  }
+}
