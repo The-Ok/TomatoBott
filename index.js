@@ -1,5 +1,4 @@
 require("dotenv").config();
-client.login(process.env.DISCORD_TOKEN);
 
 const {
     Client,
@@ -11,6 +10,10 @@ const {
 } = require("discord.js");
 
 const { createCanvas, loadImage } = require("canvas");
+
+const client = new Client({
+    intents: [GatewayIntentBits.Guilds]
+});
 
 const client = new Client({
     intents: [GatewayIntentBits.Guilds]
