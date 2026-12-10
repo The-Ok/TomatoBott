@@ -153,6 +153,27 @@ client.on("interactionCreate", async interaction => {
 });
 
 // Start
-registerCommands()
-    .then(() => client.login(process.env.DISCORD_TOKEN))
-    .catch(console.error);
+async function startBot() {
+    console.log("Starting TomatoBot...");
+
+    console.log("Token exists:",
+        !!process.env.DISCORD_TOKEN);
+
+    console.log("Client ID exists:",
+        !!process.env.CLIENT_ID);
+
+    try {
+        await client.login(process.env.DISCORD_TOKEN);
+
+        console.log("Successfully connected to Discord!");
+
+        await registerCommands();
+
+        console.log("Slash commands registered!");
+
+    } catch (error) {
+        console.error("TomatoBot startup failed:", error);
+    }
+}
+
+startBot();
