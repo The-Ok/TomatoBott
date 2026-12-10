@@ -1,5 +1,5 @@
 
-require("dotenv").config();
+import './src/app.js';
 
 const {
     Client,
